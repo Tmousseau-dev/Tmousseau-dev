@@ -24,10 +24,10 @@
 | Projet | Description | Techno |
 |---|---|---|
 | **[DeityCube](https://deitycube.fr)** | Mods (personnages RP, magie, chat vocal de proximité), launcher multiplateforme à mises à jour signées, site web | Java 21 · NeoForge · JavaFX · MariaDB · GitHub Actions |
-| **Pacman** | Reproduction du jeu Pacman (SAÉ 1.01) | C |
+| **[Pacman](https://github.com/Tmousseau-dev/Pacman)** | Pacman jouable dans le terminal : IA des fantômes (poursuite par parcours en largeur, phases dispersion/poursuite), super gommes, vies, niveaux (SAÉ 1.01 + extension) | C · Linux · ANSI |
 | **Site « The Mentalist »** | Maquette d'un site de présentation de la série, en équipe de 5 (SAÉ 1.05) | Figma |
 
 ## 📫 Me contacter
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/) <!-- remplace par ton URL -->
+- 💼 [LinkedIn](https://www.linkedin.com/in/thomas-mousseau)
 - ✉️ thomas.mousseau@etudiant.univ-rennes.fr
